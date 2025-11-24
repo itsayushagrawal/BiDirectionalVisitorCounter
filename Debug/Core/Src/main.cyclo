@@ -1,0 +1,10 @@
+../Core/Src/main.c:90:5:main	1
+../Core/Src/main.c:179:6:SystemClock_Config	3
+../Core/Src/main.c:227:13:MX_I2C1_Init	2
+../Core/Src/main.c:261:13:MX_GPIO_Init	1
+../Core/Src/main.c:287:6:RoomTask	12
+../Core/Src/main.c:347:6:CountTask	3
+../Core/Src/main.c:364:6:HallTask	7
+../Core/Src/main.c:413:6:StartDefaultTask	1
+../Core/Src/main.c:432:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:450:6:Error_Handler	1
